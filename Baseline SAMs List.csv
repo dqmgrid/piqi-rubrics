@@ -1,0 +1,37 @@
+Mnemonic,Name,HDQT_Mnemonic,HDQT_Dimension,ExecutionType_Mnemonic,Input Type
+ATTRIBUTE_INDICATOR_IS_TRUE,Attribute Indicator Is True,ACC_INVVAL,Invalid Value,STANDALONE,Simple Attribute
+ATTR_ISCODED,Attribute Is Coded,ACC_INVFMT,Invalid Format,STANDALONE,Simple Attribute
+ATTR_ISDATE,Attribute Is Date,ACC_INVFMT,Invalid Format,STANDALONE,Simple Attribute
+ATTR_ISDECIMAL,Attribute Is Decimal,ACC_INVFMT,Invalid Format,STANDALONE,Simple Attribute
+ATTRIBUTE_IS_FORMATTED_AS_NPI,Attribute Is Formatted As NPI,ACC_INVFMT,Invalid Format,STANDALONE,Simple Attribute
+ATTR_ISFUTUREDATE,Attribute Is Future Date,ACC_INVVAL,Invalid Value,STANDALONE,Simple Attribute
+ATTR_INEXTERNALLIST,Attribute Is In External List,CONF_INVMBR,Invalid Member,STANDALONE,Simple Attribute
+ATTR_INLIST,Attribute Is In List,ACC_INVVAL,Invalid Value,STANDALONE,Simple Attribute
+ATTR_ISINTEGER,Attribute Is Integer,ACC_INVFMT,Invalid Format,STANDALONE,Simple Attribute
+ATTR_ISNEGATIVENUMBER,Attribute Is Negative Number,ACC_INVVAL,Invalid Value,STANDALONE,Simple Attribute
+ATTR_ISNUMERIC,Attribute Is Numeric,ACC_INVFMT,Invalid Format,STANDALONE,Simple Attribute
+ATTR_ISPASTDATE,Attribute Is Past Date,ACC_INVVAL,Invalid Value,STANDALONE,Simple Attribute
+ATTR_ISPOPULATED,Attribute Is Populated,AV_UNPOP,Unpopulated,STANDALONE,Simple Attribute
+ATTR_ISPOSITIVENUMBER,Attribute Is Positive Number,ACC_INVVAL,Invalid Value,STANDALONE,Simple Attribute
+ATTR_ISTIME,Attribute Is Time,ACC_INVFMT,Invalid Format,STANDALONE,Simple Attribute
+ATTR_ISTIMESTAMP,Attribute Is TimeStamp,ACC_INVFMT,Invalid Format,STANDALONE,Simple Attribute
+ATTR_ISTIMESTAMPTZ,Attribute Is TimeStamp with TimeZone,ACC_INVFMT,Invalid Format,STANDALONE,Simple Attribute
+ATTR_MATCHESREGEX,Attribute Matches Regex,ACC_INVFMT,Invalid Format,STANDALONE,Simple Attribute
+CONCEPT_HASRECOGNIZEDCODESYSTEM,Codeable Concept Code System is Recognized,ACC_INVFMT,Invalid Format,STANDALONE,Simple Attribute
+CONCEPT_HASCODE,Codeable Concept has Code,AV_UNPOP,Unpopulated,STANDALONE,Codeable Concept
+CONCEPT_HASCODESYSTEM,Codeable Concept has Code System,AV_UNPOP,Unpopulated,STANDALONE,Codeable Concept
+CONCEPT_HASDISPLAY,Codeable Concept has Display,AV_UNPOP,Unpopulated,STANDALONE,Codeable Concept
+CONCEPT_ISACTIVE,Codeable Concept is Active,CONF_OBSOL,Obsolete,STANDALONE,Codeable Concept
+CONCEPT_ISCOMPLETE,Codeable Concept is Complete,AV_INCOMP,Incomplete,STANDALONE,Codeable Concept
+CONCEPT_ISCONSISTENT,Codeable Concept is Semantically Consistent,ACC_INVVAL,Invalid Value,STANDALONE,Codeable Concept
+CONCEPT_ISVALID,Codeable Concept is Valid Concept,CONF_INVMBR,Invalid Member,STANDALONE,Codeable Concept
+CONCEPT_ISVALIDMEMBER,Codeable Concept is Valid Member,CONF_INCOMP,Incompatible,STANDALONE,Codeable Concept
+CLASS_HAS_ELEMENT,Data Class: has specific element,AV_MISS,Missing,STANDALONE,Data Class
+ELEMENT_ISCLEAN,Element Is Clean,AV_INCOMP,Incomplete,STANDALONE,Element
+EVAL_ISVALID,Evaluation Is Valid,AV_INCOMP,Incomplete,STANDALONE,Simple Attribute
+OBSERVATIONVALUE_ISQUALITATIVE,Observation Value is Qualitative,ACC_INVFMT,Invalid Format,STANDALONE,Observation Value
+OBSERVATIONVALUE_MATCHESTYPE,Observation Value Matches Type,ACC_INVVAL,Invalid Value,STANDALONE,Observation Value
+OBSERVATIONVALUETYPE_INLIST,Observation Value Type in List,ACC_INVFMT,Invalid Format,STANDALONE,Observation Value
+RANGEVALUE_ISCOMPLETE,Range Value Is Complete,ACC_INVGRP,Invalid Grouping,STANDALONE,Range Value
+RANGEVALUE_ISVALID,Range Value Is Valid,ACC_INVFMT,Invalid Format,STANDALONE,Range Value
+VALUESET_DETECTION,ValueSet Detection,AV_UNPOP,Unpopulated,STANDALONE,Simple Attribute
